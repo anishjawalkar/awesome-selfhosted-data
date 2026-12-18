@@ -1,0 +1,12 @@
+name: Yukthi Webmail
+website_url: https://webmail.yukthi.com/
+source_code_url: https://github.com/Yukthi-Systems/WebMail-UI
+description: "Self-hosted webmail client with a modern React frontend and Python backend, supporting multiple domains and IMAP servers."
+licenses:
+- GPL-3.0
+platforms:
+- Nodejs
+- Python
+- Docker
+tags:
+- Communication - Email - Webmail Clients
